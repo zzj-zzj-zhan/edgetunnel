@@ -3,11 +3,15 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 workers_dev = false
-routes = [{ pattern = "jp.zhan0702.dpdns.org", custom_domain = true }]
+routes = [{ pattern = "jp.zhan0702.dpdns.org", custom_domain = true }, { pattern = "jp.zhan0702.dpdns.org/*", zone_name = "zhan0702.dpdns.org" }]
+
+[observability]
+enabled = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "ad9ceb5112244595bbf3f8f20a91fca8"
+
 
 
 
