@@ -1,27 +1,11 @@
-name = "static-edge"
-main = "_worker.js"
+name = "static-edge-pages"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
 compatibility_flags = ["nodejs_compat"]
-keep_vars = true
-workers_dev = false
-routes = [{ pattern = "jp.zhan0702.dpdns.org", custom_domain = true }, { pattern = "jp.zhan0702.dpdns.org/*", zone_name = "zhan0702.dpdns.org" }]
-
-[observability]
-enabled = true
-
-[observability.logs]
-enabled = true
-invocation_logs = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "ad9ceb5112244595bbf3f8f20a91fca8"
-
-
-
-
-
-
 
 
 
